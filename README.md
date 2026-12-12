@@ -1,28 +1,27 @@
 # TicTac-Go
 
-A Tic Tac Toe mobile app built with React Native, Expo and TypeScript. Players sign in with an email, choose X or O, play on one device, and keep win, loss and draw stats per player on the device.
+A Tic Tac Toe mobile app built with React Native, Expo and TypeScript. Players sign in with an email, choose X or O, play on one device, and keep win, loss and draw stats per player.
 
-SAIT Software Development team project ("Team TriUnity"), Aug 2025.
+SAIT Software Development team project ("Team TriUnity", Aug 2025) with Mark Madara and Gurman Harika.
 
-> 한국어 요약: React Native(Expo)와 TypeScript로 만든 틱택토 모바일 앱이에요. 이메일로 로그인하고 X나 O를 골라 한 기기에서 둘이 대전하며, 플레이어별 전적을 기기에 저장해요. SAIT 팀 프로젝트입니다.
+## What I built
 
-## Features
+- **Project setup:** the Expo + TypeScript project and screen navigation (React Navigation native stack).
+- **Login, game and stats screens:** email sign-in as a local player profile, the game board with turn tracking and winning-line detection, and the per-player stats screen.
+- **Shared app state:** `AppContext`, which keeps the current player, their X or O preference, and wins, losses and draws in AsyncStorage.
+- **About screen**, and changes to the bottom navigation bar.
 
-- Login screen (email only; used as a local player profile, no server)
-- Game screen with turn tracking and winning-line detection
-- Result screen and per-player stats (wins, losses, draws), saved with AsyncStorage
-- Mark preference (X or O) remembered per player
-- About screen and a fixed bottom navigation bar
+Gurman Harika built the result screen and the bottom navigation bar.
 
-## Tech
+**Tech:** React Native 0.79, Expo SDK 53, TypeScript, React Navigation, React Context, AsyncStorage. No backend; everything is stored on the device.
 
-React Native 0.79, Expo SDK 53, TypeScript, React Navigation (native stack), React Context, AsyncStorage.
+> 한국어 요약: React Native(Expo)와 TypeScript로 만든 틱택토 모바일 앱이에요. 제가 프로젝트 구성과 화면 이동, 로그인·게임·전적 화면, 플레이어 정보와 전적을 저장하는 AppContext를 만들었어요. SAIT 팀 프로젝트입니다.
 
 ## Run it
 
 ```bash
 npm install
-npx expo start      # then open in Expo Go, an Android emulator, an iOS simulator, or press w for web
+npx expo start      # open in Expo Go, an Android emulator or an iOS simulator
 ```
 
 ## Project layout
@@ -33,14 +32,6 @@ src/context/AppContext.tsx   Player session, mark preference and stats (AsyncSto
 src/screens/                 Login, Game, Result, Stats, About
 src/components/              Fixed bottom bar
 ```
-
-## Team and my part
-
-Team members: Mark Madara, Dongjeen Han, Gurman Harika.
-
-My part (Dongjeen Han): set up the Expo/TypeScript project and navigation, built the login, game, stats and about screens and the shared app context for sessions and stats, and worked on the bottom bar.
-
-Teammates worked on the result screen and the bottom navigation bar.
 
 ## Notes
 
